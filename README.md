@@ -1,6 +1,6 @@
 # Mini LLM Inference Engine — Stage 1
 
-## Setup (run on your own machine / Colab, not here)
+## Setup (run on Colab)
 
 ```bash
 pip install torch transformers
@@ -31,7 +31,7 @@ bigger model.
   `past_key_values` output — but write the cache bookkeeping yourself instead
   of relying on `.generate()`.
 
-## Next stages (not yet built)
+## Next stages
 - Stage 2: KV caching (`past_key_values`), compare timing directly against this
 - Stage 3: batching multiple sequences at once (padding + attention masking,
   then continuous batching)
